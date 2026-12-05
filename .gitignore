@@ -1,0 +1,10 @@
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+
+# 제공된 실행 바이너리 및 키/로그 파일 (로컬/서버에서만 사용)
+agent-app*
+*.key
+*.log
+*.log.*
