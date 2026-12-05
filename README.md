@@ -32,7 +32,7 @@ linux-agent-monitor/
    - 앱 프로세스 및 `15034` 포트 LISTEN 확인 (실패 시 `exit 1`)
    - UFW 방화벽 활성 상태 점검 (비활성 시 `[WARNING]` 출력 후 계속 진행)
    - CPU / MEM / DISK 사용률 수집 및 임계값(`20% / 10% / 80%`) 초과 시 `[WARNING]` 출력
-   - `/var/log/agent-app/monitor.log`에 표준 포맷 기록 + `10MB / 10개 파일` 용량 로테이션
+   - `/var/log/agent-app/monitor.log`에 `>>`(이어쓰기) 방식으로 표준 포맷 기록 + `10MB / 10개 파일` 용량 로테이션 (`>`는 덮어쓰기로 기존 로그 유실 위험이 있으므로 누적 기록에는 `>>` 사용)
    - `agent-admin` 계정의 `crontab`으로 매분(`* * * * *`) 자동 실행
 
 ## 빠른 시작 (Ubuntu 22.04)
